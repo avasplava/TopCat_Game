@@ -24,22 +24,42 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (miceNeeded.mice >= bobbyBigRequirements)
-        {
-            canBribeBobby = true;
-            Debug.Log("Can now bribe Bobby Big");
-        }
-        
-        if (miceNeeded.mice >= gusRequirements)
-        {
-            canBribeGus = true;
-            Debug.Log("Can now bribe Gus");
-        }
+       
+    }
 
+    public void BribeBobby()
+    {
+        if(miceNeeded.mice >= bobbyBigRequirements)
+        {
+            miceNeeded.mice -= bobbyBigRequirements;
+        }
+        else
+        {
+            Debug.Log("Not Enough Mice for Bobby Big :(");
+        }
+    }
+
+    public void BribeMinnie()
+    {
         if (miceNeeded.mice >= minniesRequirements)
         {
-            canBribeMinnie = true;
-            Debug.Log("Can now bribe Minnie");
+            miceNeeded.mice -= minniesRequirements;
+        }
+        else
+        {
+            Debug.Log("Not Enough Mice for Minnie :(");
+        }
+    }
+
+    public void BribeGus()
+    {
+        if (miceNeeded.mice >= gusRequirements)
+        {
+            miceNeeded.mice -= gusRequirements;
+        }
+        else
+        {
+            Debug.Log("Not Enough Mice for Gus :(");
         }
     }
 }
