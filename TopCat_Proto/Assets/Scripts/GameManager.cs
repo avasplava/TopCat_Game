@@ -1,8 +1,11 @@
+using TMPro;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
     public MiceCollection miceNeeded;
+
+    public TMP_Text partyText;
 
     [Header("Cats Needs")]
     public int bobbyBigRequirements;
@@ -12,14 +15,17 @@ public class GameManager : MonoBehaviour
     [Header("Bobby Big Stuff")]
     public GameObject bobbyBigModel;
     public GameObject alleyBobbyArea;
+    public GameObject bobbyTeamIcon;
 
     [Header("Minnie Stuff")]
     public GameObject minnieModel;
     public GameObject alleyMinnieArea;
+    public GameObject minnieTeamIcon;
 
     [Header("Gus Stuff")]
     public GameObject gusModel;
     public GameObject alleyGusArea;
+    public GameObject gusTeamIcon;
 
     public bool canBribeBobby;
     public bool canBribeGus;
@@ -45,6 +51,9 @@ public class GameManager : MonoBehaviour
         {
             miceNeeded.mice -= bobbyBigRequirements;
             bobbyBigModel.transform.position = alleyBobbyArea.transform.position;
+            bobbyTeamIcon.gameObject.SetActive(true);
+
+            partyText.text = "Party: ";
         }
         else
         {
@@ -58,6 +67,9 @@ public class GameManager : MonoBehaviour
         {
             miceNeeded.mice -= minniesRequirements;
             minnieModel.transform.position = alleyMinnieArea.transform.position;
+            minnieTeamIcon.gameObject.SetActive(true);
+
+            partyText.text = "Party: ";
         }
         else
         {
@@ -71,6 +83,9 @@ public class GameManager : MonoBehaviour
         {
             miceNeeded.mice -= gusRequirements;
             gusModel.transform.position = alleyGusArea.transform.position;
+            gusTeamIcon.gameObject.SetActive(true);
+
+            partyText.text = "Party: ";
         }
         else
         {
