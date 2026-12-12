@@ -4838,12 +4838,15 @@ MonoBehaviour:
   bobbyBigModel: {fileID: 745015771}
   alleyBobbyArea: {fileID: 1205813509}
   bobbyTeamIcon: {fileID: 1038904997}
+  bobbyBribeInteraction: {fileID: 948588990}
   minnieModel: {fileID: 1673457055}
   alleyMinnieArea: {fileID: 1085324776}
   minnieTeamIcon: {fileID: 1183348239}
+  minnieBribeInteraction: {fileID: 997586619}
   gusModel: {fileID: 1854525391}
   alleyGusArea: {fileID: 1391189022}
   gusTeamIcon: {fileID: 284712568}
+  gusBribeInteraction: {fileID: 979203187}
   canBribeBobby: 0
   canBribeGus: 0
   canBribeMinnie: 0
