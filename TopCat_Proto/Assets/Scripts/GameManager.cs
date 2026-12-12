@@ -9,6 +9,18 @@ public class GameManager : MonoBehaviour
     public int gusRequirements;
     public int minniesRequirements;
 
+    [Header("Bobby Big Stuff")]
+    public GameObject bobbyBigModel;
+    public GameObject alleyBobbyArea;
+
+    [Header("Minnie Stuff")]
+    public GameObject minnieModel;
+    public GameObject alleyMinnieArea;
+
+    [Header("Gus Stuff")]
+    public GameObject gusModel;
+    public GameObject alleyGusArea;
+
     public bool canBribeBobby;
     public bool canBribeGus;
     public bool canBribeMinnie;
@@ -32,6 +44,7 @@ public class GameManager : MonoBehaviour
         if(miceNeeded.mice >= bobbyBigRequirements)
         {
             miceNeeded.mice -= bobbyBigRequirements;
+            bobbyBigModel.transform.position = alleyBobbyArea.transform.position;
         }
         else
         {
@@ -44,6 +57,7 @@ public class GameManager : MonoBehaviour
         if (miceNeeded.mice >= minniesRequirements)
         {
             miceNeeded.mice -= minniesRequirements;
+            minnieModel.transform.position = alleyMinnieArea.transform.position;
         }
         else
         {
@@ -56,6 +70,7 @@ public class GameManager : MonoBehaviour
         if (miceNeeded.mice >= gusRequirements)
         {
             miceNeeded.mice -= gusRequirements;
+            gusModel.transform.position = alleyGusArea.transform.position;
         }
         else
         {
