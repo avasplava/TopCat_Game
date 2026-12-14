@@ -27,18 +27,18 @@ public class BattleManager : MonoBehaviour
         }
     }
 
-    void DamageBase()
+    public void DamageBase()
     {
         //for when your cat has hit the enemys base?
     }
 
-    void PlayerWin()
+    public void PlayerWin()
     {
         //Bring player to win screen
         Debug.Log("You are the Top Cat!!!");
     }
 
-    void PlayerLose()
+    public void PlayerLose()
     {
         //Bring player to lose screen/back to the bribe scene
         Debug.Log("Better luck next time...you lost all your health.");
