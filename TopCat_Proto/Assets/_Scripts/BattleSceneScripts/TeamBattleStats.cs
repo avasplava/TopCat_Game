@@ -23,7 +23,7 @@ public class TeamBattleStats : MonoBehaviour
         transform.Translate(speed * Time.deltaTime, 0, 0);
     }
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject.CompareTag("EnemyBase"))
         {
