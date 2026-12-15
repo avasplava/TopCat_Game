@@ -7,10 +7,14 @@ public class BattleManager : MonoBehaviour
     public int playerBaseHealth;
     public int enemyBaseHealth;
 
+    public GameObject winScreen;
+    public GameObject loseScreen;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        winScreen.SetActive(false);
+        loseScreen.SetActive(false);
     }
 
     // Update is called once per frame
@@ -38,11 +42,13 @@ public class BattleManager : MonoBehaviour
     {
         //Bring player to win screen
         Debug.Log("You are the Top Cat!!!");
+        winScreen.SetActive(true);
     }
 
     public void PlayerLose()
     {
         //Bring player to lose screen/back to the bribe scene
         Debug.Log("Better luck next time...you lost all your health.");
+        loseScreen.SetActive(true);
     }
 }
