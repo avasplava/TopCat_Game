@@ -7,6 +7,9 @@ TagManager:
   - Mice
   - EnemyBase
   - Enemy
+  - Gus
+  - Mini
+  - Bobby
   layers:
   - Default
   - TransparentFX

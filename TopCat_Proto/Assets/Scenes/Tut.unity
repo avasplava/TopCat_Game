@@ -4851,10 +4851,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBattleStats
   health: 2
-  attackDamage: 1
+  attackDamage: 2
   attackCooldown: 2
   speed: 10
-  playerStats: {fileID: 901632912}
+  gusStats: {fileID: 901632912}
+  minnieStats: {fileID: 0}
+  bobbyStats: {fileID: 0}
   _bm: {fileID: 828593868}
 --- !u!50 &456063502
 Rigidbody2D:
@@ -7629,7 +7631,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29e178f2c36ed63429f503a3a0c6ecbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeamBattleStats
-  health: 5
+  playerHealth: 5
   attackDamage: 1
   attackCooldown: 1
   speed: 10
@@ -13552,7 +13554,7 @@ GameObject:
   - component: {fileID: 1709713869}
   m_Layer: 0
   m_Name: AttackCollision
-  m_TagString: Player
+  m_TagString: Gus
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

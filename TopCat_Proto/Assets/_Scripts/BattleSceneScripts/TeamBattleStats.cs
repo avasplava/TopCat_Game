@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class TeamBattleStats : MonoBehaviour
 {
-    public int health;
+    public int playerHealth;
     public int attackDamage;
     public float attackCooldown;
     public float speed;

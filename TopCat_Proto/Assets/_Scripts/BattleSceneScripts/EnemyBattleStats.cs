@@ -10,7 +10,9 @@ public class EnemyBattleStats : MonoBehaviour
     private float lastTimeAttacked;
     public float speed;
 
-    public TeamBattleStats playerStats;
+    public TeamBattleStats gusStats;
+    public TeamBattleStats minnieStats;
+    public TeamBattleStats bobbyStats;
 
     public BattleManager _bm;
 
@@ -30,24 +32,46 @@ public class EnemyBattleStats : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        if (collision.gameObject.CompareTag("Gus"))
         {
-            //Attack player
-            Attack();
-        }
-    }
 
-    public void Attack()
-    {
-        if (lastTimeAttacked > 0)
+            if (lastTimeAttacked > 0)
+            {
+                return;
+            }
+
+            lastTimeAttacked = attackCooldown;
+            gusStats.playerHealth -= attackDamage;
+            Debug.Log(gusStats.playerHealth);
+            Debug.Log("Enemy Attacks!");
+        }
+
+        if (collision.gameObject.CompareTag("Mini"))
         {
-            return;
+
+            if (lastTimeAttacked > 0)
+            {
+                return;
+            }
+
+            lastTimeAttacked = attackCooldown;
+            minnieStats.playerHealth -= attackDamage;
+            Debug.Log(minnieStats.playerHealth);
+            Debug.Log("Enemy Attacks!");
         }
 
-        lastTimeAttacked = attackCooldown;
-        playerStats.health -= attackDamage;
-        Debug.Log(playerStats.health);
-        Debug.Log("Enemy Attacks!");
-        
+        if (collision.gameObject.CompareTag("Bobby"))
+        {
+
+            if (lastTimeAttacked > 0)
+            {
+                return;
+            }
+
+            lastTimeAttacked = attackCooldown;
+            bobbyStats.playerHealth -= attackDamage;
+            Debug.Log(bobbyStats.playerHealth);
+            Debug.Log("Enemy Attacks!");
+        }
     }
 }
