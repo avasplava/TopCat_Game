@@ -42,7 +42,7 @@ public class EnemyBattleStats : MonoBehaviour
             {
                 return;
             }
-            gusStats = GameObject.Find("Gus_Battle").GetComponent<TeamBattleStats>();
+            gusStats = GameObject.Find("Gus_Battle(Clone)").GetComponent<TeamBattleStats>();
 
             lastTimeAttacked = attackCooldown;
             gusStats.playerHealth -= attackDamage;
