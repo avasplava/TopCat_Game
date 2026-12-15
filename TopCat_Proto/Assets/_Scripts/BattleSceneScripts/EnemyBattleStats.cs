@@ -24,6 +24,8 @@ public class EnemyBattleStats : MonoBehaviour
     void Update()
     {
         transform.Translate(-speed * Time.deltaTime, 0, 0);
+
+        lastTimeAttacked -= Time.deltaTime;
     }
 
     public void OnTriggerEnter2D(Collider2D collision)
@@ -37,18 +39,15 @@ public class EnemyBattleStats : MonoBehaviour
 
     public void Attack()
     {
-        lastTimeAttacked = Time.time;
-
-        if (Time.time < lastTimeAttacked + attackCooldown)
+        if (lastTimeAttacked > 0)
         {
             return;
         }
-        else
-        {
-            playerStats.health -= attackDamage;
-            Debug.Log(playerStats.health);
-        }
 
+        lastTimeAttacked = attackCooldown;
+        playerStats.health -= attackDamage;
+        Debug.Log(playerStats.health);
         Debug.Log("Enemy Attacks!");
+        
     }
 }
