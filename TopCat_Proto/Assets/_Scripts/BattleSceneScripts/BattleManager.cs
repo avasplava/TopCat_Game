@@ -38,6 +38,13 @@ public class BattleManager : MonoBehaviour
         Debug.Log("Enemy Base Health: " + enemyBaseHealth);
     }
 
+    public void DamagePlayerBase()
+    {
+        //for when your cat has hit the enemys base?
+        playerBaseHealth -= 1;
+        Debug.Log("Player Base Health: " + playerBaseHealth);
+    }
+
     public void PlayerWin()
     {
         //Bring player to win screen

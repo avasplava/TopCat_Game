@@ -10,6 +10,7 @@ TagManager:
   - Gus
   - Mini
   - Bobby
+  - PlayerBase
   layers:
   - Default
   - TransparentFX

@@ -82,5 +82,12 @@ public class EnemyBattleStats : MonoBehaviour
             Debug.Log(bobbyStats.playerHealth);
             Debug.Log("Enemy Attacks!");
         }
+
+        if (collision.gameObject.CompareTag("PlayerBase"))
+        {
+            _bm.DamagePlayerBase();
+            Debug.Log("Player Base Hit!");
+            Destroy(this.gameObject);
+        }
     }
 }
