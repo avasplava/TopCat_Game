@@ -55,6 +55,11 @@ public class TeamBattleStats : MonoBehaviour
             lastTimeAttacked = attackCooldown;
             enemyStats.health -= attackDamage;
             Debug.Log("Enemy Hit!");
+
+            if (enemyStats.health <= 0)
+            {
+                Destroy(enemyStats.gameObject);
+            }
         }
     }
 }
