@@ -20,7 +20,7 @@ public class EnemyBattleStats : MonoBehaviour
     void Start()
     {
         
-        //minnieStats = GameObject.Find("Minnie_Battle").GetComponent<TeamBattleStats>();
+        
         //bobbyStats = GameObject.Find("Bobby_Battle").GetComponent<TeamBattleStats>();
         _bm = GameObject.Find("BattleManager").GetComponent<BattleManager>();
     }
@@ -63,10 +63,17 @@ public class EnemyBattleStats : MonoBehaviour
                 return;
             }
 
+            minnieStats = GameObject.Find("Minnie_Battle(Clone)").GetComponent<TeamBattleStats>();
+
             lastTimeAttacked = attackCooldown;
             minnieStats.playerHealth -= attackDamage;
             Debug.Log(minnieStats.playerHealth);
             Debug.Log("Enemy Attacks!");
+
+            if (minnieStats.playerHealth < 0)
+            {
+                Destroy(minnieStats.gameObject);
+            }
         }
 
         if (collision.gameObject.CompareTag("Bobby"))

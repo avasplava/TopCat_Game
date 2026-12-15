@@ -9,6 +9,7 @@ public class BattleManager : MonoBehaviour
 
     public GameObject winScreen;
     public GameObject loseScreen;
+    public GameObject battleScreen;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -49,11 +50,14 @@ public class BattleManager : MonoBehaviour
     {
         //Bring player to win screen
         winScreen.SetActive(true);
+        battleScreen.SetActive(false);
+
     }
 
     public void PlayerLose()
     {
         //Bring player to lose screen/back to the bribe scene
         loseScreen.SetActive(true);
+        battleScreen.SetActive(false);
     }
 }
