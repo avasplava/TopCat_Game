@@ -19,7 +19,10 @@ public class EnemyBattleStats : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        gusStats = GameObject.Find("Gus_Battle").GetComponent<TeamBattleStats>();
+        //minnieStats = GameObject.Find("Minnie_Battle").GetComponent<TeamBattleStats>();
+        //bobbyStats = GameObject.Find("Bobby_Battle").GetComponent<TeamBattleStats>();
+        _bm = GameObject.Find("BattleManager").GetComponent<BattleManager>();
     }
 
     // Update is called once per frame

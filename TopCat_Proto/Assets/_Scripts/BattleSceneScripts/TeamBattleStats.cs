@@ -15,8 +15,10 @@ public class TeamBattleStats : MonoBehaviour
     public int attackDamage;
     public float attackCooldown;
     public float speed;
+    private float lastTimeAttacked;
 
     public BattleManager _bm;
+    public EnemyBattleStats enemyStats;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -28,6 +30,8 @@ public class TeamBattleStats : MonoBehaviour
     void Update()
     {
         transform.Translate(speed * Time.deltaTime, 0, 0); //Makes cat go forward each frame
+
+        lastTimeAttacked -= Time.deltaTime;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -37,6 +41,20 @@ public class TeamBattleStats : MonoBehaviour
             _bm.DamageBase();
             Debug.Log("Enemy Base Hit!");
             Destroy(this.gameObject);
+        }
+
+        if (other.gameObject.CompareTag("Enemy"))
+        {
+            if (lastTimeAttacked > 0)
+            {
+                return;
+            }
+
+            enemyStats = GameObject.Find("Enemy(Clone)").GetComponent<EnemyBattleStats>();
+
+            lastTimeAttacked = attackCooldown;
+            enemyStats.health -= attackDamage;
+            Debug.Log("Enemy Hit!");
         }
     }
 }
