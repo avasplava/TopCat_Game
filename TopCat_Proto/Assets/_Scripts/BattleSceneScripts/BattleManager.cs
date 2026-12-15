@@ -41,14 +41,12 @@ public class BattleManager : MonoBehaviour
     public void PlayerWin()
     {
         //Bring player to win screen
-        Debug.Log("You are the Top Cat!!!");
         winScreen.SetActive(true);
     }
 
     public void PlayerLose()
     {
         //Bring player to lose screen/back to the bribe scene
-        Debug.Log("Better luck next time...you lost all your health.");
         loseScreen.SetActive(true);
     }
 }

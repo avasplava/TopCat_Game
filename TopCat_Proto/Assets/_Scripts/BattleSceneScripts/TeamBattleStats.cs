@@ -4,6 +4,13 @@ using UnityEngine;
 
 public class TeamBattleStats : MonoBehaviour
 {
+    [Header("Cat Start of Battle Stats for Resets")] //This is for when the game gets reset without going back to the main menu, so that the stats get reset instead of whatever they were at the end of the battle
+    public int startPlayerHealth;
+    public int startAttackDamage;
+    public float startAttackCooldown;
+    public float startSpeed;
+
+    [Header("Cat Stats")]
     public int playerHealth;
     public int attackDamage;
     public float attackCooldown;
@@ -20,7 +27,7 @@ public class TeamBattleStats : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.Translate(speed * Time.deltaTime, 0, 0);
+        transform.Translate(speed * Time.deltaTime, 0, 0); //Makes cat go forward each frame
     }
 
     private void OnTriggerEnter2D(Collider2D other)

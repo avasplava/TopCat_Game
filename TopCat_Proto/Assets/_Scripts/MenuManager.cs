@@ -8,6 +8,10 @@ public class MenuManager : MonoBehaviour
     public GameObject bribeScreen;
     public GameObject battleScreen;
 
+    public TeamBattleStats gus_tbs;
+    public TeamBattleStats minnie_tbs;
+    public TeamBattleStats bobby_tbs;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void ResetGame()
     {
@@ -16,6 +20,20 @@ public class MenuManager : MonoBehaviour
         battleScreen.SetActive(false);
         bribeScreen.SetActive(true);
 
-        Debug.Log("Button pressed");
+        gus_tbs.playerHealth = gus_tbs.startPlayerHealth;
+        gus_tbs.attackDamage = gus_tbs.startAttackDamage;
+        gus_tbs.attackCooldown = gus_tbs.startAttackCooldown;
+        gus_tbs.speed = gus_tbs.startSpeed;
+
+        minnie_tbs.playerHealth = minnie_tbs.startPlayerHealth;
+        minnie_tbs.attackDamage = minnie_tbs.startAttackDamage;
+        minnie_tbs.attackCooldown = minnie_tbs.startAttackCooldown;
+        minnie_tbs.speed = minnie_tbs.startSpeed;
+
+        bobby_tbs.playerHealth = bobby_tbs.startPlayerHealth;
+        bobby_tbs.attackDamage = bobby_tbs.startAttackDamage;
+        bobby_tbs.attackCooldown = bobby_tbs.startAttackCooldown;
+        bobby_tbs.speed = bobby_tbs.startSpeed;
+        //also make cat and enemy spawners stop and restart once scene has been set active again
     }
 }
