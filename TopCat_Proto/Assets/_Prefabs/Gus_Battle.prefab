@@ -186,16 +186,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29e178f2c36ed63429f503a3a0c6ecbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeamBattleStats
-  startPlayerHealth: 5
+  startPlayerHealth: 3
   startAttackDamage: 1
   startAttackCooldown: 1
   startSpeed: 10
-  playerHealth: 5
+  playerHealth: 3
   attackDamage: 1
   attackCooldown: 1
   speed: 10
   _bm: {fileID: 0}
   enemyStats: {fileID: 0}
+  attackEnemyAudio: {fileID: 0}
+  attackBaseAudio: {fileID: 0}
 --- !u!95 &3481996057740664409
 Animator:
   serializedVersion: 7

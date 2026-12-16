@@ -187,15 +187,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeamBattleStats
   startPlayerHealth: 5
-  startAttackDamage: 1
-  startAttackCooldown: 1
+  startAttackDamage: 3
+  startAttackCooldown: 3
   startSpeed: 8
   playerHealth: 5
   attackDamage: 3
-  attackCooldown: 1
+  attackCooldown: 3
   speed: 8
   _bm: {fileID: 0}
   enemyStats: {fileID: 1831239059644036853, guid: 388a21df31742804cb4eb7239e599484, type: 3}
+  attackEnemyAudio: {fileID: 0}
+  attackBaseAudio: {fileID: 0}
 --- !u!50 &7818150927367022881
 Rigidbody2D:
   serializedVersion: 5
@@ -257,7 +259,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.041231632, y: 0.104352236}
+  m_Offset: {x: -0.012487292, y: 0.104352236}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -267,7 +269,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.0375366, y: 4.9112954}
+  m_Size: {x: 5.095025, y: 4.9112954}
   m_EdgeRadius: 0
 --- !u!95 &6569708729308295725
 Animator:

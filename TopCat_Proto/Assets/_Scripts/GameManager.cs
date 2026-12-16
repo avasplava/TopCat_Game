@@ -37,6 +37,7 @@ public class GameManager : MonoBehaviour
     public AudioSource catCollectedSound;
 
     public GameObject battleAreaUnlock; //to transition into the battle scene
+    public GameObject notEnoughMice;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -72,6 +73,7 @@ public class GameManager : MonoBehaviour
         else
         {
             Debug.Log("Not Enough Mice for Bobby Big :(");
+            notEnoughMice.SetActive(true);
         }
     }
 
@@ -91,6 +93,7 @@ public class GameManager : MonoBehaviour
         else
         {
             Debug.Log("Not Enough Mice for Minnie :(");
+            notEnoughMice.SetActive(true);
         }
     }
 
@@ -110,6 +113,7 @@ public class GameManager : MonoBehaviour
         else
         {
             Debug.Log("Not Enough Mice for Gus :(");
+            notEnoughMice.SetActive(true);
         }
     }
 }

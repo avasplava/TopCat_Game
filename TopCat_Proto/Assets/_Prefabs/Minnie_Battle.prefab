@@ -187,15 +187,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeamBattleStats
   startPlayerHealth: 5
-  startAttackDamage: 1
-  startAttackCooldown: 1
+  startAttackDamage: 2
+  startAttackCooldown: 2
   startSpeed: 8
   playerHealth: 5
-  attackDamage: 1
-  attackCooldown: 1
+  attackDamage: 2
+  attackCooldown: 2
   speed: 8
   _bm: {fileID: 0}
   enemyStats: {fileID: 1831239059644036853, guid: 388a21df31742804cb4eb7239e599484, type: 3}
+  attackEnemyAudio: {fileID: 0}
+  attackBaseAudio: {fileID: 0}
 --- !u!50 &7818150927367022881
 Rigidbody2D:
   serializedVersion: 5
