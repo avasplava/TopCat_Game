@@ -19,9 +19,6 @@ public class EnemyBattleStats : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
-        
-        //bobbyStats = GameObject.Find("Bobby_Battle").GetComponent<TeamBattleStats>();
         _bm = GameObject.Find("BattleManager").GetComponent<BattleManager>();
     }
 
@@ -84,10 +81,17 @@ public class EnemyBattleStats : MonoBehaviour
                 return;
             }
 
+            bobbyStats = GameObject.Find("Bobby_Battle(Clone)").GetComponent<TeamBattleStats>();
+
             lastTimeAttacked = attackCooldown;
             bobbyStats.playerHealth -= attackDamage;
             Debug.Log(bobbyStats.playerHealth);
             Debug.Log("Enemy Attacks!");
+
+            if (bobbyStats.playerHealth < 0)
+            {
+                Destroy(bobbyStats.gameObject);
+            }
         }
 
         if (collision.gameObject.CompareTag("PlayerBase"))
