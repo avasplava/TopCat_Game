@@ -34,6 +34,8 @@ public class GameManager : MonoBehaviour
     public bool bribeGus;
     public bool bribeMinnie;
 
+    public AudioSource catCollectedSound;
+
     public GameObject battleAreaUnlock; //to transition into the battle scene
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -63,6 +65,7 @@ public class GameManager : MonoBehaviour
             bobbyTeamIcon.gameObject.SetActive(true);
             bobbyBribeInteraction.SetActive(false);
             bribeBobby = true;
+            catCollectedSound.Play();
 
             partyText.text = "Party: ";
         }
@@ -81,6 +84,7 @@ public class GameManager : MonoBehaviour
             minnieTeamIcon.gameObject.SetActive(true);
             minnieBribeInteraction.SetActive(false);
             bribeMinnie = true;
+            catCollectedSound.Play();
 
             partyText.text = "Party: ";
         }
@@ -99,6 +103,7 @@ public class GameManager : MonoBehaviour
             gusTeamIcon.gameObject.SetActive(true);
             gusBribeInteraction.SetActive(false);
             bribeGus = true;
+            catCollectedSound.Play();
 
             partyText.text = "Party: ";
         }
