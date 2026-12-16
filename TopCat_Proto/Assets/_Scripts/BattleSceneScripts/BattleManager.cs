@@ -11,6 +11,9 @@ public class BattleManager : MonoBehaviour
     public GameObject loseScreen;
     public GameObject battleScreen;
 
+    public AudioSource enemyBaseAudio;
+    public AudioSource playerBaseAudio;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -38,6 +41,7 @@ public class BattleManager : MonoBehaviour
         //for when your cat has hit the enemys base?
         enemyBaseHealth -= 1;
         Debug.Log("Enemy Base Health: " + enemyBaseHealth);
+        enemyBaseAudio.Play();
     }
 
     public void DamagePlayerBase()
@@ -45,6 +49,7 @@ public class BattleManager : MonoBehaviour
         //for when your cat has hit the enemys base?
         playerBaseHealth -= 1;
         Debug.Log("Player Base Health: " + playerBaseHealth);
+        playerBaseAudio.Play();
     }
 
     public void PlayerWin()

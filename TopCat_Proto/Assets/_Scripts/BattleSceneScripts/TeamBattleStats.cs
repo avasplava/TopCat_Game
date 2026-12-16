@@ -66,6 +66,7 @@ public class TeamBattleStats : MonoBehaviour
             if (enemyStats.health <= 0)
             {
                 Destroy(enemyStats.gameObject);
+                attackEnemyAudio.Stop();
             }
         }
 
