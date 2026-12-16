@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 106358980170025454}
   - component: {fileID: 4636015516579148591}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: AttackColiision
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -48,7 +48,7 @@ BoxCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1024
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -92,7 +92,7 @@ GameObject:
   - component: {fileID: 1831239059644036853}
   - component: {fileID: 6867556112895270367}
   - component: {fileID: 5755838902878936939}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Enemy
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -259,7 +259,7 @@ BoxCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1024
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2

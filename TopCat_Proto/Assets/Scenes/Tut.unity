@@ -4063,6 +4063,7 @@ MonoBehaviour:
   gusPrefab: {fileID: 7922857921385041047, guid: 0bdfbeeefabb2a24298cf0f0e3f8bfe8, type: 3}
   minniePrefab: {fileID: 5902084367012445684, guid: 8d5855d9e51e4ad49b60e315fedb88ee, type: 3}
   bobbyPrefab: {fileID: 5902084367012445684, guid: f36b0023006f3164eaf27def23239088, type: 3}
+  spawnCooldown: 2
 --- !u!1 &353276527
 GameObject:
   m_ObjectHideFlags: 0
