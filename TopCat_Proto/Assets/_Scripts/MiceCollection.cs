@@ -9,7 +9,7 @@ public class MiceCollection : MonoBehaviour
 
     private void Update()
     {
-        miceText.text = "Mice: " + mice.ToString();
+        miceText.text = mice.ToString();
     }
 
     private void OnTriggerEnter(Collider other)
