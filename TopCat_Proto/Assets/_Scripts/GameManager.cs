@@ -30,22 +30,28 @@ public class GameManager : MonoBehaviour
     public GameObject gusTeamIcon;
     public GameObject gusBribeInteraction;
 
-    public bool canBribeBobby;
-    public bool canBribeGus;
-    public bool canBribeMinnie;
+    public bool bribeBobby;
+    public bool bribeGus;
+    public bool bribeMinnie;
+
+    public GameObject battleAreaUnlock; //to transition into the battle scene
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        canBribeBobby = false;
-        canBribeGus = false;
-        canBribeMinnie = false;
+        bribeBobby = false;
+        bribeGus = false;
+        bribeMinnie = false;
+        battleAreaUnlock.SetActive(false);
     }
 
     // Update is called once per frame
     void Update()
     {
-       
+       if (bribeBobby &&  bribeGus && bribeMinnie == true)
+        {
+            battleAreaUnlock.SetActive(true);
+        }
     }
 
     public void BribeBobby()
@@ -56,6 +62,7 @@ public class GameManager : MonoBehaviour
             bobbyBigModel.transform.position = alleyBobbyArea.transform.position;
             bobbyTeamIcon.gameObject.SetActive(true);
             bobbyBribeInteraction.SetActive(false);
+            bribeBobby = true;
 
             partyText.text = "Party: ";
         }
@@ -73,6 +80,7 @@ public class GameManager : MonoBehaviour
             minnieModel.transform.position = alleyMinnieArea.transform.position;
             minnieTeamIcon.gameObject.SetActive(true);
             minnieBribeInteraction.SetActive(false);
+            bribeMinnie = true;
 
             partyText.text = "Party: ";
         }
@@ -90,6 +98,7 @@ public class GameManager : MonoBehaviour
             gusModel.transform.position = alleyGusArea.transform.position;
             gusTeamIcon.gameObject.SetActive(true);
             gusBribeInteraction.SetActive(false);
+            bribeGus = true;
 
             partyText.text = "Party: ";
         }

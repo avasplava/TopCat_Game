@@ -61,5 +61,10 @@ public class TeamBattleStats : MonoBehaviour
                 Destroy(enemyStats.gameObject);
             }
         }
+
+        if (other.gameObject.CompareTag("KillZone"))
+        {
+            Destroy(this.gameObject);
+        }
     }
 }

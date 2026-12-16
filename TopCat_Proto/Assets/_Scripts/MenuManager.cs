@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class MenuManager : MonoBehaviour
 {
@@ -12,7 +13,12 @@ public class MenuManager : MonoBehaviour
     public TeamBattleStats minnie_tbs;
     public TeamBattleStats bobby_tbs;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public int sceneIndex;
+
+    public void MainMenu()
+    {
+        SceneManager.LoadSceneAsync(sceneIndex);
+    }
     public void ResetGame()
     {
         winScreen.SetActive(false);

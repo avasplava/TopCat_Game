@@ -100,5 +100,10 @@ public class EnemyBattleStats : MonoBehaviour
             Debug.Log("Player Base Hit!");
             Destroy(this.gameObject);
         }
+
+        if (collision.gameObject.CompareTag("KillZone"))
+        {
+            Destroy(this.gameObject);
+        }
     }
 }

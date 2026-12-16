@@ -11,6 +11,7 @@ TagManager:
   - Mini
   - Bobby
   - PlayerBase
+  - KillZone
   layers:
   - Default
   - TransparentFX
