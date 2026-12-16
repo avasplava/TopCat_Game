@@ -20,10 +20,15 @@ public class TeamBattleStats : MonoBehaviour
     public BattleManager _bm;
     public EnemyBattleStats enemyStats;
 
+    public AudioSource attackEnemyAudio;
+    public AudioSource attackBaseAudio;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _bm = GameObject.Find("BattleManager").GetComponent<BattleManager>();
+        attackEnemyAudio = GameObject.Find("CatAttackEnemy").GetComponent<AudioSource>();
+        attackBaseAudio = GameObject.Find("CatAttackEnemy").GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -39,6 +44,7 @@ public class TeamBattleStats : MonoBehaviour
         if (other.gameObject.CompareTag("EnemyBase"))
         {
             _bm.DamageBase();
+            attackBaseAudio.Play();
             Debug.Log("Enemy Base Hit!");
             Destroy(this.gameObject);
         }
@@ -54,6 +60,7 @@ public class TeamBattleStats : MonoBehaviour
 
             lastTimeAttacked = attackCooldown;
             enemyStats.health -= attackDamage;
+            attackEnemyAudio.Play();
             Debug.Log("Enemy Hit!");
 
             if (enemyStats.health <= 0)
@@ -64,7 +71,7 @@ public class TeamBattleStats : MonoBehaviour
 
         if (other.gameObject.CompareTag("KillZone"))
         {
-            Destroy(this.gameObject);
+            Destroy(gameObject);
         }
     }
 }
