@@ -3,7 +3,6 @@ using TMPro;
 
 public class BattleManager : MonoBehaviour
 {
-
     public int playerBaseHealth;
     public int enemyBaseHealth;
 

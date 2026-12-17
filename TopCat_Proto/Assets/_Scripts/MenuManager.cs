@@ -8,6 +8,7 @@ public class MenuManager : MonoBehaviour
     public GameObject loseScreen;
     public GameObject bribeScreen;
     public GameObject battleScreen;
+    public BattleManager _bm;
 
     public TeamBattleStats gus_tbs;
     public TeamBattleStats minnie_tbs;
@@ -17,8 +18,14 @@ public class MenuManager : MonoBehaviour
 
     public void MainMenu()
     {
+        winScreen.SetActive(false);
+        loseScreen.SetActive(false);
+        battleScreen.SetActive(false);
+        bribeScreen.SetActive(true);
+
         SceneManager.LoadSceneAsync(sceneIndex);
     }
+
     public void ResetGame()
     {
         winScreen.SetActive(false);
@@ -40,6 +47,8 @@ public class MenuManager : MonoBehaviour
         bobby_tbs.attackDamage = bobby_tbs.startAttackDamage;
         bobby_tbs.attackCooldown = bobby_tbs.startAttackCooldown;
         bobby_tbs.speed = bobby_tbs.startSpeed;
-        //also make cat and enemy spawners stop and restart once scene has been set active again
+
+        _bm.playerBaseHealth = 3;
+        _bm.enemyBaseHealth = 3;
     }
 }

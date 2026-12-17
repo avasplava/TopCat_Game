@@ -35,6 +35,7 @@ public class GameManager : MonoBehaviour
     public bool bribeMinnie;
 
     public AudioSource catCollectedSound;
+    public ParticleSystem starEffect;
 
     public GameObject battleAreaUnlock; //to transition into the battle scene
     public GameObject notEnoughMice;
@@ -51,7 +52,7 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-       if (bribeBobby &&  bribeGus && bribeMinnie == true)
+       if (bribeBobby && bribeGus && bribeMinnie == true)
         {
             battleAreaUnlock.SetActive(true);
         }
@@ -67,6 +68,7 @@ public class GameManager : MonoBehaviour
             bobbyBribeInteraction.SetActive(false);
             bribeBobby = true;
             catCollectedSound.Play();
+            starEffect.Play();
 
             partyText.text = "Party: ";
         }
@@ -87,6 +89,7 @@ public class GameManager : MonoBehaviour
             minnieBribeInteraction.SetActive(false);
             bribeMinnie = true;
             catCollectedSound.Play();
+            starEffect.Play();
 
             partyText.text = "Party: ";
         }
@@ -107,6 +110,7 @@ public class GameManager : MonoBehaviour
             gusBribeInteraction.SetActive(false);
             bribeGus = true;
             catCollectedSound.Play();
+            starEffect.Play();
 
             partyText.text = "Party: ";
         }
