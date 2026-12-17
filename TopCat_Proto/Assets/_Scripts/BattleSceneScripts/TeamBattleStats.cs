@@ -22,6 +22,7 @@ public class TeamBattleStats : MonoBehaviour
 
     public AudioSource attackEnemyAudio;
     public AudioSource attackBaseAudio;
+    public ParticleSystem attackEffect;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -29,6 +30,7 @@ public class TeamBattleStats : MonoBehaviour
         _bm = GameObject.Find("BattleManager").GetComponent<BattleManager>();
         attackEnemyAudio = GameObject.Find("CatAttackEnemy").GetComponent<AudioSource>();
         attackBaseAudio = GameObject.Find("CatAttackEnemy").GetComponent<AudioSource>();
+        attackEffect = GetComponentInChildren<ParticleSystem>();
     }
 
     // Update is called once per frame
@@ -61,6 +63,7 @@ public class TeamBattleStats : MonoBehaviour
             lastTimeAttacked = attackCooldown;
             enemyStats.health -= attackDamage;
             attackEnemyAudio.Play();
+            attackEffect.Play();
             Debug.Log("Enemy Hit!");
 
             if (enemyStats.health <= 0)
