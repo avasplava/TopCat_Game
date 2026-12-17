@@ -1,10 +1,13 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class BattleManager : MonoBehaviour
 {
     public int playerBaseHealth;
+    public GameObject starOne, starTwo, starThree;
     public int enemyBaseHealth;
+    public GameObject evilStarOne, evilStarTwo, evilStarThree;
 
     public GameObject winScreen;
     public GameObject loseScreen;
@@ -32,6 +35,42 @@ public class BattleManager : MonoBehaviour
         if(enemyBaseHealth <= 0)
         {
             PlayerWin();
+        }
+
+        if (playerBaseHealth == 3)
+        {
+            starThree.SetActive(true);
+            starTwo.SetActive(true);
+            starOne.SetActive(true);
+        }
+
+        if (playerBaseHealth == 2)
+        {
+            starThree.SetActive(false);
+        }
+
+        if (playerBaseHealth == 1)
+        {
+            starThree.SetActive(false);
+            starTwo.SetActive(false);
+        }
+
+        if (enemyBaseHealth == 3)
+        {
+            evilStarThree.SetActive(true);
+            evilStarTwo.SetActive(true);
+            evilStarOne.SetActive(true);
+        }
+
+        if (enemyBaseHealth == 2)
+        {
+            evilStarOne.SetActive(false);
+        }
+
+        if (enemyBaseHealth == 1)
+        {
+            evilStarOne.SetActive(false);
+            evilStarTwo.SetActive(false);
         }
     }
 
